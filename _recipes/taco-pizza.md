@@ -2,7 +2,7 @@
 layout: recipe
 title: "Taco Pizza"
 category: "dinner"
-author: "Grandma"
+author: "Laura"
 description: "A layered taco pizza loaded with refried beans, seasoned tomato sauce, spiced ground beef, melted cheese, and fresh toppings."
 prep_time: "15 mins"
 cook_time: "15 mins"
