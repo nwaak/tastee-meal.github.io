@@ -8,7 +8,7 @@ prep_time: "5 mins"
 cook_time: ""
 total_time: "5 mins"
 servings: "18 servings (6 Tbsp)"
-image: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1795637530686-33972b17fdf3?auto=format&fit=crop&w=1200&q=80"
 
 ingredient_sections:
   - section_title: "Seasoning Blend"
