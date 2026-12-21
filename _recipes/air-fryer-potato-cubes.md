@@ -2,7 +2,7 @@
 layout: recipe
 title: "Air Fryer Potato Cubes"
 category: "sides"
-author: "Self"
+author: "Nolan"
 description: "Crispy, golden air fryer potato cubes soaked for extra crunch and seasoned with oil, salt, and pepper."
 prep_time: "20 mins"
 cook_time: "20 mins"
